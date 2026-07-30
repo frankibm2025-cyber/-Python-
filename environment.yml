@@ -1,0 +1,12 @@
+name: water-python
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - joblib
+  - openpyxl
+  - jupyter
+  - notebook
